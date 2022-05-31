@@ -14,7 +14,7 @@
 |10|How many wheels should the machine contain ?|A minimum of 6 wheels should be attached.|||Yes|
 |11|What should be the maximum range to controll the device ?|It should be controlled from about 10 meters.|||Yes|
 |12|What walking of the machine speed would you prefer ?|it should be nearly around 1 km/hr|||Yes|
-|13|What should be the capacity of seed storage ?|Approximately about 2 kg is enough.||||
+|13|What should be the capacity of seed storage ?|Approximately about 2 kg is enough.|||Yes|
 
 Problem Definition
 |A semi-automatic seed straight sowing machine which will sow seeds automatically and operated by our personal mobile. Consisting of rocker boggie mechanism which would be able to travel over the small obstacles and through rough paths too, it should also be able to sprinkle water along with sowing. A low weight easy to carryn machine consisting a minimum of 6 wheels, controlled from about 10 meters of distance travelling with a speed of 1 km/hr and having a seed storage about 2 kg, within a budget of Rs. 4000 only.|
