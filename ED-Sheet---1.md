@@ -1,5 +1,7 @@
-# ED-1
-## *TEAM NUMBER-11*
+# 1. Problem Defination
+## Need Statement : 
+Former wants a machine to sow seeds and sprinkle water automatically and autonomously.
+### 1.1 Questions and Answers
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Does the machine should work automatically ?|Yes, it should sow seeds automatically.|Yes|||
@@ -16,5 +18,22 @@
 |12|What walking of the machine speed would you prefer ?|it should be nearly around 1 km/hr|||Yes|
 |13|What should be the capacity of seed storage ?|Approximately about 2 kg is enough.|||Yes|
 
-## Problem Definition:
-A semi-automatic seed straight sowing machine which will sow seeds automatically and operated by our personal mobile. Consisting of rocker boggie mechanism which would be able to travel over the small obstacles and through rough paths too, it should also be able to sprinkle water along with sowing. A low weight easy to carry machine consisting a minimum of 6 wheels, controlled from about 10 meters of distance travelling with a speed of 1 km/hr and having a seed storage about 2 kg, within a budget of Rs. 4000 only.
+### Basic Survey and Requirements
+|Sl.no|Observation from surveys| Requirements|
+|--|--|--|
+|1.|Weight of machines|preferably low weight and easy to carry|
+|2.|Range to control|The machine should work fine for atleast 10-15 Meters|
+|3.|Cost|It should be built with minimum badget|
+|4.|Additional features|Machine should sprinkle water along with sowing|
+|5.|Machine speed|It should sow upto 30 seeds per minute|
+
+### 1.3 Identifying Client's Objectives
+|Sl.no|Objectives|
+|--|--|
+|1.|Machine should sow seeds automatically|
+|2.|Machine should be semi automatic|
+|3.|Machine should be portable|
+|4.|Machine should be user-friendly|
+
+### Problem Defination Version 1.1 : 
+A semi-automatic seed sowing machine which will sow seeds automatically, which should be portable and user friendly.
