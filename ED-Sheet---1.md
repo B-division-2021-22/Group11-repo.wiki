@@ -55,6 +55,8 @@ A semi-automatic seed sowing machine which will sow seeds automatically, which s
 
 ## 1.5 Established Function
 |Sl.no| Function|
+|--|--|
 |1.| It should be operated by personal mobile|
 |2.| Avoid Obstacles and travel on rough road|
 |3.| Sprinkle water along with seed sowing|
+
