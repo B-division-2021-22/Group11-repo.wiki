@@ -3,7 +3,7 @@
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Does the machine should work automatically ?|Yes, it should sow seeds automatically.|Yes|||
-|2|What type of sowing do you prefer straight or sprinkled ?|It should be straight sowing machine|Yes|||
+|2|What type of sowing do you prefer straight or sprinkled ?|It should be straight sowing machine|yes|||
 |3|Whether it should be automatic or semi automatic ?|It should be semi automatic|Yes|||
 |4|Whether it should be controlled with a remote or personal mobile ?|It should be operated by our personal mobile.||Yes||
 |5|It should involve rocker bogie mechanism or a simple one ?|Yes I would prefer rocker bogie mechanism.||Yes||
