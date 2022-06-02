@@ -1,7 +1,7 @@
 # 1. Problem Defination
 ## Need Statement : 
 Farmer wants a machine to sow seeds and sprinkle water automatically and autonomously.
-### 1.1 Questions and Answers
+## 1.1 Questions and Answers
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Does the machine should work automatically ?|Yes, it should sow seeds automatically.|Yes|||
@@ -27,7 +27,7 @@ Farmer wants a machine to sow seeds and sprinkle water automatically and autonom
 |4.|Additional features|Machine should sprinkle water along with sowing|
 |5.|Machine speed|It should sow upto 30 seeds per minute|
 
-### 1.3 Identifying Client's Objectives
+## 1.3 Identifying Client's Objectives
 |Sl.no|Objectives|
 |--|--|
 |1.|Machine should sow seeds automatically|
@@ -35,11 +35,12 @@ Farmer wants a machine to sow seeds and sprinkle water automatically and autonom
 |3.|Machine should be portable|
 |4.|Machine should be user-friendly|
 |5.|It should involve rocker's bogie mechanism|
+|6.|Rubber wheels should be used|
 
 ### Problem Defination Version 1.1 : 
 A semi-automatic seed sowing machine which will sow seeds automatically, which should be portable and user friendly.
 
-### 1.4 Identify Constraints
+## 1.4 Identify Constraints
 |Sl.no|Constraints|
 |--|--|
 |1.|The budget should not exceed 4000/-|
@@ -48,3 +49,12 @@ A semi-automatic seed sowing machine which will sow seeds automatically, which s
 |4.|Sowing speed should be about 30-40 seeds/min|
 |5.|It should have a minimum of 6 wheels|
 |6.|The seed storage capacity should be 300-400 grams| 
+
+### Problem defination version 1.2 : 
+A semi-automatic seed sowing machine which will sow seeds automatically, which should be portable and user friendly. The machine should be controlled from about 10 to 15 meters, It should be a 6 wheels machine minimum of 2Kg in weight. It should have storage capacity of about 300-400 grams and should sow at a speed of 30-40 seeds/min, This should all be covered within a price of 4000/- .
+
+## 1.5 Established Function
+|Sl.no| Function|
+|1.| It should be operated by personal mobile|
+|2.| Avoid Obstacles and travel on rough road|
+|3.| Sprinkle water along with seed sowing|
