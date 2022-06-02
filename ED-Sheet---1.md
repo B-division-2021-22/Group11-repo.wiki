@@ -1,6 +1,6 @@
 # 1. Problem Defination
 ## Need Statement : 
-Former wants a machine to sow seeds and sprinkle water automatically and autonomously.
+Farmer wants a machine to sow seeds and sprinkle water automatically and autonomously.
 ### 1.1 Questions and Answers
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
@@ -34,6 +34,17 @@ Former wants a machine to sow seeds and sprinkle water automatically and autonom
 |2.|Machine should be semi automatic|
 |3.|Machine should be portable|
 |4.|Machine should be user-friendly|
+|5.|It should involve rocker's bogie mechanism|
 
 ### Problem Defination Version 1.1 : 
 A semi-automatic seed sowing machine which will sow seeds automatically, which should be portable and user friendly.
+
+### 1.4 Identify Constraints
+|Sl.no|Constraints|
+|--|--|
+|1.|The budget should not exceed 4000/-|
+|2.|It should be controlled from 10-15 meters|
+|3.|The weight should not exceed 2 kg|
+|4.|Sowing speed should be about 30-40 seeds/min|
+|5.|It should have a minimum of 6 wheels|
+|6.|The seed storage capacity should be 300-400 grams| 
