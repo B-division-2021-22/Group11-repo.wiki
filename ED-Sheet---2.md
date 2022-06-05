@@ -19,3 +19,5 @@
 |||->Chain drive|
 |||->Rubber Wheels|
 ## *Activity 2* - Function Tree 
+![WhatsApp Image 2022-06-05 at 7 01 40 PM](https://user-images.githubusercontent.com/105427460/172053188-e57fb89a-8710-4400-bcef-2fca2ca39bc4.jpeg)
+
