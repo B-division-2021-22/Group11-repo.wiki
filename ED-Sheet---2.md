@@ -26,7 +26,10 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 |Sl no.|Sub functions|Means 1|Means 2|Means 3|
 |--|--|--|--|--|
-|1.|Storage Unit|< img scr="https://user-images.githubusercontent.com/105427378/172055665-668f6a17-6b25-4fb0-8f9a-e624d15c8a1d.png" width="200" height="200">
+|1.|Storage Unit|<img src="https://user-images.githubusercontent.com/105427378/172055894-6094fd74-2215-42c8-90fc-55fd0da80575.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172055981-8b40e66e-db46-486b-802e-c13aeedd2842.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172056098-692f2b1a-49d5-4489-911d-d99525cb0033.png" width="200" height="180">|
+|2.|Movement of machine|<img src="https://user-images.githubusercontent.com/105427378/172056171-061fc555-ec2c-49e0-8cdf-8f75447e6106.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172056251-b9caa581-2bfe-4845-bf0c-cfb1175ffae1.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172056394-aeba87cf-fffb-4112-bbf7-180c2a65b69b.png" width="200" height="180">|
+|3.|Sprinkle water|<img src="https://user-images.githubusercontent.com/105427378/172057308-2b79d82c-ba3d-46e9-bc04-ff6ebf12d027.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172057359-3bd627ec-f982-41e3-9eee-12d24d24e5e5.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172057487-5aa06f67-5f12-4fec-ab6b-54739bbd4676.png" width="200" height="180">|
+|4.|Machine Operating|<img src="https://user-images.githubusercontent.com/105427378/172058144-1d557b48-4185-482c-b733-299a16c77891.png" width="200" height="180">|<img src="https://user-images.githubusercontent.com/105427378/172057487-5aa06f67-5f12-4fec-ab6b-54739bbd4676.png" width="200" height="180">|
 
 
 
